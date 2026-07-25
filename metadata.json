@@ -1,0 +1,6 @@
+{
+  "name": "Indian Number Plate Recognition",
+  "description": "AI-powered detection and extraction of Indian vehicle license plates with state RTO breakdown, vehicle class analysis, and format validation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
